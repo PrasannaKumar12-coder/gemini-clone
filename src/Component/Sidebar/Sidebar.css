@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* sidebar main */
+.sidebar {
+    color: #c3c7c4;
+    padding: 25px 15px;
+    background-color: #282a2c;
+    min-height: 100vh;
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.icons {
+    color: #c3c7c4;
+    font-size: 16px;
+    padding: 5px 7px;
+    border-radius: 50%;
+}
+
+.icons:hover{
+    background-color: #424446;
+}
+
+.menu-search-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* side bar new chat */
+.new-chat {
+    margin-top: 30px;
+    display: flex;
+    gap: 16px;
+    align-items: top;
+    padding: 10px 5px;
+    border-radius: 15px;
+}
+
+.new-chat-icons {
+    color: #6b6d6e;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.new-chat-text {
+    color: #6b6d6e;
+    font-size: 14px;
+    font-weight: 500;
+}
+.new-chat:hover{
+    background-color: #424446;
+
+}
+
+/* gems heading*/
+.gem {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #a2a9b0;
+    font-weight: 400;
+}
+
+/* story book */
+.story-book {
+    cursor: pointer;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius:15px;
+}
+
+.story-book-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-book {
+    font-size: 16px;
+    border-radius: 50%;
+    color: #009cbc;
+    background-color: #004144;
+    padding: 4px;
+}
+
+.story-book-text {
+    letter-spacing: 0.5px;
+    color: #a2a9b0;
+    font-size: 13px;
+}
+.pin-icon {
+    margin-top: 2px;
+    font-size: 16px;
+    display: block;
+}
+
+.three-dots-icon {
+    padding-right: 5px;
+    display: none;
+    font-weight: 500;
+}
+
+/* When hovering .story-book */
+.story-book:hover .three-dots-icon {
+    display: block;
+    background-color: #424446;
+}
+
+/* Also hide .pin-icon on hover */
+.story-book:hover .pin-icon {
+    display: none;
+}
+
+
+/* gems */
+.gems {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    padding: 10px 5px;
+    border-radius: 10px;
+}
+
+.gems-icon {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+.gems-text {
+    color: #a2a9b0;
+    font-size: 14px;
+    margin-top: -9px;
+
+}
+
+.gems:hover{
+    background-color: #424446;
+}
+/* recents */
+.recent{
+    margin-top: 30px;
+    font-size: 14px;
+    color: #a2a9b0;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+/* Bottom */
+.settings {
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 16px;
+    padding: 10px 5px;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.settings-text {
+    margin-top: -2px;
+    color: #a2a9b0;
+}
+
+.settings:hover{
+    background-color: #424446;
+
+}

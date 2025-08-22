@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* sidebar main */
+.sidebar {
+    color: #c3c7c4;
+    padding: 25px 15px;
+    background-color: #282a2c;
+    min-height: 100vh;
+    width: 18vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.icons {
+    color: #c3c7c4;
+    font-size: 16px;
+    padding: 5px 7px;
+    border-radius: 50%;
+}
+
+.icons:hover{
+    background-color: #424446;
+}
+
+.menu-search-icons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* side bar new chat */
+.new-chat {
+    margin-top: 30px;
+    display: flex;
+    gap: 16px;
+    align-items: top;
+    padding: 10px 5px;
+    border-radius: 15px;
+}
+
+.new-chat-icons {
+    color: #6b6d6e;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.new-chat-text {
+    color: #6b6d6e;
+    font-size: 14px;
+    font-weight: 500;
+}
+.new-chat:hover{
+    background-color: #424446;
+}
+
+/* gems heading - FIXED CLASS NAME */
+.gem-heading {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #a2a9b0;
+    font-weight: 400;
+}
+
+/* story book */
+.story-book {
+    cursor: pointer;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+    border-radius:15px;
+}
+
+.story-book-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-book {
+    font-size: 16px;
+    border-radius: 50%;
+    color: #009cbc;
+    background-color: #004144;
+    padding: 4px;
+}
+
+.story-book-text {
+    letter-spacing: 0.5px;
+    color: #a2a9b0;
+    font-size: 13px;
+}
+
+.pin-icon {
+    margin-top: 2px;
+    font-size: 16px;
+}
+
+.story-book:hover{
+    background-color: #424446;
+}
+
+/* gems section - FIXED CLASS NAME */
+.gems-section {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    padding: 10px 5px;
+    border-radius: 10px;
+}
+
+.gems-icon {
+    margin-left: 5px;
+    font-size: 18px;
+}
+
+.gems-text {
+    color: #a2a9b0;
+    font-size: 14px;
+    margin-top: -9px;
+}
+
+.gems-section:hover{
+    background-color: #424446;
+}
+
+/* recents */
+.recent{
+    margin-top: 30px;
+    font-size: 14px;
+    color: #a2a9b0;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+/* Bottom */
+.settings {
+    cursor: pointer;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 16px;
+    padding: 10px 5px;
+    border-radius: 15px;
+    align-items: center;
+}
+
+.settings-text {
+    margin-top: -2px;
+    color: #a2a9b0;
+}
+
+.settings:hover{
+    background-color: #424446;
+}
+
+/* Title hovering effect */
+.icon-styling {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.icon-styling .icon-menu-text {
+    visibility: hidden;
+    width: max-content;
+    background-color: whitesmoke;
+    color: rgb(48, 46, 46);
+    text-align: center;
+    padding: 4px 15px;
+    border-radius: 4px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    
+    /* Position above the element */
+    position: absolute;
+    left: 250%;
+    top: 130%;
+    transform: translateX(-50%) scale(0.5);
+    transform-origin: top center;
+    
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+/* search */
+.search-postion .icon-menu-text {
+    left: 50%;
+    top: 130%;
+}
+
+/* new chat position */
+.new-chat-tooltip .icon-menu-text {
+    left: 600%;
+    top: 200%;
+}
+
+/* storybook tooltip position */
+.storybook-tooltip .icon-menu-text {
+    left: 1200%;
+    top: 30%;
+}
+
+/* gems tooltip position */
+.gems-tooltip .icon-menu-text {
+   left: 1650%;
+    top: 30%;
+}
+
+/* settings tooltip position */
+.settings-tooltip .icon-menu-text {
+    left: 1000%;
+    top: -200%;
+}
+
+/* Make these divs trigger the tooltip - UPDATED SELECTORS */
+.new-chat:hover .icon-menu-text,
+.story-book:hover .icon-menu-text,
+.gems-section:hover .icon-menu-text,
+.settings:hover .icon-menu-text {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
+
+/* hoverings */
+.icon-styling:hover .icon-menu-text,
+.search-postion:hover .icon-menu-text {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+}
